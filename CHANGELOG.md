@@ -6,6 +6,14 @@ describe changes from this baseline after they are implemented and verified.
 
 ## Unreleased
 
+### Changed
+
+- Website: the twig mark sprouts when the page opens. The stem grows, the
+  leaves unfurl from the bottom up, and the face opens its eyes. Afterwards it
+  blinks and sways now and then, only while it is on screen, and drawing
+  nothing in between. With reduced motion it appears whole and still. The page
+  also starts lower instead of against the top edge.
+
 ### Fixed
 
 - macOS: untracked and ignored files inside tracked directories are no longer

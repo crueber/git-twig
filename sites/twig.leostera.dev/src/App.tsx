@@ -4,6 +4,7 @@ import benchmarks from "virtual:twig-benchmarks";
 import { DiskChart } from "./PreviewChart";
 import { copyText } from "./clipboard";
 import { detectPlatform, largestSaving, type Platform } from "./platform";
+import { TwigMark } from "./TwigMark";
 
 export const installCommand = "npm i -g git-twig";
 export const onboardPrompt =
@@ -78,7 +79,7 @@ export default function App() {
       <main>
         <section className="hero" aria-labelledby="title">
           <div className="twig-mark">
-            <img src="/twig.svg" width="96" height="96" alt="" />
+            <TwigMark />
           </div>
           <h1 id="title">twig</h1>
           <p className="tagline">lightweight git-worktrees for agents</p>

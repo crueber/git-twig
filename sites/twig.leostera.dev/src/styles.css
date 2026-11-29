@@ -43,7 +43,7 @@ code {
 }
 .hero {
   text-align: center;
-  padding: 20px 0 20px;
+  padding: 56px 0 20px;
 }
 .twig-mark {
   display: grid;
@@ -55,7 +55,9 @@ code {
   border-radius: 41% 59% 54% 46% / 48% 46% 54% 52%;
   transform: rotate(-5deg);
 }
-.twig-mark img {
+.twig-mark img,
+.twig-mark canvas {
+  display: block;
   width: 62px;
   height: 62px;
   transform: rotate(5deg);
@@ -299,7 +301,7 @@ footer a:hover {
     padding: 0 20px;
   }
   .hero {
-    padding: 20px 0 24px;
+    padding: 40px 0 24px;
   }
   h1 {
     font-size: 72px;
